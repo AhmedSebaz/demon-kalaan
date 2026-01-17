@@ -1,4 +1,4 @@
 # demon-kalaan
-kaalan is nothing but a insane
+kaalan is nothing but an insane
 <br>
 author - kaalan nigga
